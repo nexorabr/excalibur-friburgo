@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Excalibur Café | Nova Friburgo</title>
+<meta name="description" content="Excalibur Café, cafeteria no Centro de Nova Friburgo. Café, chocolate, salgados e doces.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#1b100a;--cacau:#2e1b10;--ouro:#e3a52b;--ouro2:#8a5a0c;--creme:#f6ecda;--tinta:#2a1a10;--mad:#b5651d}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Manrope,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.08}
+.w{width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.dark{background:var(--noite);color:var(--creme)}
+.cacau{background:var(--cacau);color:var(--creme)}
+.rot{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--ouro2);margin-bottom:14px}
+.dark .rot,.cacau .rot{color:var(--ouro)}
+h2{font-size:clamp(32px,8vw,54px);margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:4px;background:var(--ouro);color:var(--noite);font-weight:800;text-decoration:none;font-size:16px}
+.btn.o{background:none;border:1.5px solid var(--creme);color:var(--creme)}
+.bar{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:16px 22px;color:var(--creme)}
+.bar b{font-family:Marcellus,serif;font-weight:400;font-size:20px;letter-spacing:.14em;text-transform:uppercase}
+.bar a{color:var(--ouro);font-weight:800;font-size:14px;text-decoration:none}
+/* topo */
+.hero{position:relative;background:var(--noite);color:var(--creme);padding:0}
+.hero .pic0{height:62vh;min-height:380px;max-height:620px;overflow:hidden}
+.hero .pic0 img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .tx{padding:34px 22px 56px;max-width:1120px;margin:0 auto}
+.hero h1{font-size:clamp(40px,11.5vw,84px);margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--ouro)}
+.hero p{max-width:520px;opacity:.88;margin-bottom:26px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+.nota{font-size:14px;margin-bottom:18px;color:var(--ouro);font-weight:700}
+@media(min-width:860px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh}.hero .pic0{height:100%;max-height:none;order:2}.hero .tx{align-self:center;padding:90px 40px 40px 6vw;margin:0}}
+/* faixa */
+.faixa{background:var(--ouro);color:var(--noite);padding:20px 0}
+.faixa .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;font-weight:800;font-size:15px}
+/* vitrine */
+.grade{display:grid;grid-template-columns:minmax(0,1fr);gap:34px;margin-top:30px}
+@media(min-width:760px){.grade{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.it .pic{aspect-ratio:4/5;overflow:hidden;background:#d9c7a8}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it h3{font-size:28px;margin:16px 0 6px}
+.it p{margin-bottom:14px;max-width:46ch}
+.it a{font-weight:800;color:var(--ouro2);text-decoration:none;border-bottom:2px solid var(--ouro);padding-bottom:2px}
+/* frase */
+.frase{text-align:left}
+.frase p{font-family:Marcellus,serif;font-size:clamp(30px,7.4vw,60px);line-height:1.15;max-width:18em}
+/* a casa */
+.casa .duo{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);margin-top:28px}
+@media(min-width:760px){.casa .duo{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:end}}
+.casa .pic{aspect-ratio:3/4;overflow:hidden}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa .txt{max-width:520px}
+.casa .txt p{margin-bottom:14px}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.gal div{aspect-ratio:1/1;overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover}
+.gal div:first-child{grid-column:span 2;aspect-ratio:16/10}
+@media(min-width:760px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal div:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+/* depoimentos */
+.dep{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);margin-top:26px}
+@media(min-width:860px){.dep{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dep blockquote{border-top:3px solid var(--ouro);padding-top:16px;font-size:18px;line-height:1.5}
+.dep cite{display:block;margin-top:12px;font-style:normal;font-size:14px;color:var(--ouro);font-weight:700}
+/* pedido */
+[data-pedido]{max-width:620px;margin-top:22px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+[data-pedido] legend{font-weight:800;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){border:1.5px solid rgba(246,236,218,.4);padding:12px 14px;border-radius:4px;display:flex;align-items:center;font-weight:700}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--ouro);color:var(--noite);border-color:var(--ouro)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--creme);outline-offset:2px}
+[data-pedido] input[type=text]{margin:8px 0 18px;padding:0 14px;border-radius:4px;border:1.5px solid rgba(246,236,218,.4);background:var(--noite);color:var(--creme);display:block}
+[data-pedido] [data-msg]{background:rgba(246,236,218,.08);padding:14px;border-left:3px solid var(--ouro);margin-bottom:18px;font-size:15px}
+/* duvidas */
+details{border-bottom:1px solid rgba(42,26,16,.25)}
+summary{font-weight:800;font-size:18px;padding:14px 0}
+summary::after{content:"+";font-size:26px;color:var(--ouro2)}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 0 18px;max-width:60ch}
+/* horario */
+.hor{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.hor{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:11px 0;border-bottom:1px solid rgba(246,236,218,.2)}
+.hor td:last-child{text-align:right;font-weight:700;color:var(--ouro)}
+footer{background:#000;color:#cbb99c;padding:30px 0 110px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo .btn{width:100%;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+@media(min-width:860px){.fixo{display:none}}
+</style></head><body>
+<header class="hero" id="topo">
+ <div class="bar"><b>Excalibur</b><a href="https://wa.me/5522992377959" data-btn>Chamar no WhatsApp</a></div>
+ <div class="pic0" data-abre="0"><img src="img/top.jpg" alt="Calda de chocolate sendo servida sobre uma fatia de bolo de chocolate" width="1024" height="1536"></div>
+ <div class="tx">
+  <p class="nota" data-abre="1">4,8 no Google · 130 avaliações</p>
+  <h1 data-abre="2">Café, chocolate e <em>boa conversa</em> no Centro.</h1>
+  <p data-abre="3">A cafeteria de Nova Friburgo para parar um pouco, pedir alguma coisa quente e ficar à vontade.</p>
+  <div class="acts" data-abre="4" data-cta-topo><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn o" data-btn href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="faixa"><div class="w"><span>Terça a sábado, das 9h30 às 19h</span><span>Domingo, 12h30 às 17h</span><span>Centro, Nova Friburgo</span></div></div>
+
+<section id="vitrine"><div class="w">
+ <p class="rot">Da vitrine e do balcão</p><h2>O que pedir quando chegar</h2>
+ <p style="max-width:52ch">Seis boas razões para entrar. O que tem em cada dia a gente confirma pelo WhatsApp.</p>
+ <div class="grade">
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/choc.jpg" alt="Chocolate servido de uma xícara" loading="lazy"></div><h3>Chocolate</h3><p>Para a tarde fria de serra: chocolate cremoso servido na xícara, como a casa gosta de fazer.</p><a data-btn href="https://wa.me/5522992377959?text=Oi%2C%20Excalibur!%20Vim%20pelo%20site%20e%20quero%20pedir%20chocolate.">Pedir chocolate</a></article>
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Fatia de bolo de chocolate com calda" loading="lazy"></div><h3>Bolo de chocolate com calda</h3><p>Para quem veio pela sobremesa e não pretende dividir.</p><a data-btn href="https://wa.me/5522992377959?text=Oi%2C%20Excalibur!%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20chocolate%20com%20calda.">Pedir o bolo</a></article>
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café com leite com desenho de latte art" loading="lazy"></div><h3>Café com latte art</h3><p>O café da pausa, feito com capricho e servido com desenho na espuma.</p><a data-btn href="https://wa.me/5522992377959?text=Oi%2C%20Excalibur!%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9.">Pedir um café</a></article>
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/salgado.jpg" alt="Salgado folhado dourado com gergelim" loading="lazy"></div><h3>Salgado folhado</h3><p>Massa dourada e crocante, bom para o lanche da tarde ou o almoço leve.</p><a data-btn href="https://wa.me/5522992377959?text=Oi%2C%20Excalibur!%20Vim%20pelo%20site%20e%20quero%20um%20salgado.">Pedir salgado</a></article>
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/gelado.jpg" alt="Copo alto de bebida gelada com espuma" loading="lazy"></div><h3>Bebida gelada</h3><p>Para os dias de calor, um copo alto e gelado ao lado do salgado.</p><a data-btn href="https://wa.me/5522992377959?text=Oi%2C%20Excalibur!%20Vim%20pelo%20site%20e%20quero%20uma%20bebida%20gelada.">Pedir bebida</a></article>
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de doces e salgados no balcão" loading="lazy"></div><h3>A vitrine do balcão</h3><p>Doces e salgados expostos no balcão de madeira. Chegue e escolha olhando.</p><a data-btn href="https://wa.me/5522992377959?text=Oi%2C%20Excalibur!%20Vim%20pelo%20site.%20O%20que%20tem%20na%20vitrine%20hoje%3F">Perguntar o que tem hoje</a></article>
+ </div>
+</div></section>
+
+<section class="dark frase"><div class="w"><p data-palavras>Um café sem pressa, um chocolate para a tarde fria e uma mesa esperando por você.</p></div></section>
+
+<section class="casa"><div class="w">
+ <p class="rot">A casa</p><h2>Por dentro e por fora</h2>
+ <div class="duo">
+  <div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:3/4"><img src="img/salao.jpg" alt="Salão do café com mesas de madeira e luz quente no teto" loading="lazy"></div></div>
+  <div class="txt"><p>Fica na Rua Prefeito José Eugênio Müller, 177, Loja 2, no Centro de Nova Friburgo. Dá para sentar com calma, em mesa de madeira, com iluminação quente.</p><p>Uma cliente descreveu a entrada como um pequeno vilarejo da Itália. É lá que você passa antes de chegar ao balcão.</p><div class="pic" data-entra="foto" style="margin-top:20px"><div class="pic" style="aspect-ratio:3/4;max-width:340px"><img src="img/entrada.jpg" alt="Entrada com placa do Excalibur Café" loading="lazy"></div></div></div>
+ </div>
+</div></section>
+
+<section class="cacau"><div class="w">
+ <p class="rot">Galeria</p><h2>Um pouco do dia a dia</h2>
+ <div class="gal"><div><img src="img/mesa.jpg" alt="Mesa redonda de madeira no salão" loading="lazy"></div><div><img src="img/latte.jpg" alt="Latte art na xícara branca" loading="lazy"></div><div><img src="img/placa.jpg" alt="Placa do Excalibur Café" loading="lazy"></div><div><img src="img/choc.jpg" alt="Chocolate sendo servido" loading="lazy" style="object-position:30% 20%"></div><div><img src="img/vitrine.jpg" alt="Vitrine do balcão" loading="lazy"></div></div>
+</div></section>
+
+<section class="dark"><div class="w">
+ <p class="rot">Quem deu 5 estrelas</p><h2>O que dizem no Google</h2>
+ <div class="dep">
+  <blockquote data-entra="sobe">Ambiente agradável, atendimento impecável (fomos atendidos pelo Bruno), comida saborosa e ótimos preços!!!<br>Excelente experiência!!!<cite>Arlen Q. · no Google</cite></blockquote>
+  <blockquote data-entra="sobe">Adorei a experiência, ambiente super agradável, atendimento maravilhoso e tudo extremamente saboroso. Recomendo.<cite>Aline M. · no Google</cite></blockquote>
+  <blockquote data-entra="sobe">Lugar incrível, agradável e muito bom o atendimento. Não tem como não se sentir à vontade para uma boa conversa lá; a começar pela entrada que parece um pequeno vilarejo da itália. Hoje entrou de vez para a lista dos meus lugares favoritos.<cite>Lais A. · no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="cacau" id="pedido"><div class="w">
+ <p class="rot">Pedido</p><h2>Monte o seu pedido</h2>
+ <p style="max-width:50ch">Marque o que quer, a mensagem se escreve sozinha e segue direto para o WhatsApp da casa.</p>
+ <form data-pedido="5522992377959" data-oi="Oi, Excalibur! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="chocolate" checked>Chocolate</label>
+   <label><input type="checkbox" value="bolo de chocolate com calda">Bolo com calda</label>
+   <label><input type="checkbox" value="café">Café</label>
+   <label><input type="checkbox" value="salgado folhado">Salgado</label>
+   <label><input type="checkbox" value="bebida gelada">Bebida gelada</label>
+   <label><input type="checkbox" value="algo da vitrine">Da vitrine</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Excalibur! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5522992377959" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section><div class="w">
+ <p class="rot">Dúvidas</p><h2>Antes de vir</h2>
+ <details><summary>Como faço um pedido?</summary><p>Monte o pedido acima e envie pelo WhatsApp, ou chame direto em (22) 99237-7959.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa pelo WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>Segunda, 12h30 às 19h. Terça a sábado, 9h30 às 19h. Domingo, 12h30 às 17h.</p></details>
+ <details><summary>Onde fica?</summary><p>Rua Prefeito José Eugênio Müller, 177, Loja 2, Centro, Nova Friburgo, RJ.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>O que tem hoje?</summary><p>A vitrine muda. Pergunte no WhatsApp e a casa responde.</p></details>
+</div></section>
+
+<section class="dark"><div class="w hor">
+ <div><p class="rot">Horário</p><h2>Quando abrir</h2><table>
+ <tr><td>Segunda</td><td>12h30 – 19h</td></tr><tr><td>Terça a sexta</td><td>9h30 – 19h</td></tr><tr><td>Sábado</td><td>9h30 – 19h</td></tr><tr><td>Domingo</td><td>12h30 – 17h</td></tr></table></div>
+ <div><p class="rot">Endereço</p><h2>Como chegar</h2><p style="margin-bottom:20px">R. Pref. José Eugênio Müller, 177 - Loja 2<br>Centro, Nova Friburgo - RJ, 28610-010</p><p style="margin-bottom:20px">WhatsApp: (22) 99237-7959<br>Instagram: @excalibur.cafe</p><a class="btn" data-btn href="https://wa.me/5522992377959">Chamar no WhatsApp</a></div>
+</div></section>
+<footer><div class="w">Excalibur Café · Nova Friburgo, RJ</div></footer>
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Montar meu pedido</a></div>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
